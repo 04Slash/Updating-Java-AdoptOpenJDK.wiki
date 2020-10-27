@@ -1,12 +1,12 @@
 A guide to downloading and installing AdoptOpenJDK and getting Twitch to use that new version of java.
 
 ---
-First we must get the proper version of AdoptOpenJDK. Visit the [AdoptOpenJDK website](https://adoptopenjdk.net/releases.html) and ensure that 'OpenJDK 8 (LTS)' and 'HotSpot' are selected. Select your operating system and the make sure the architecture is set to x64. From here you will want the JRE, NOT the JDK. The JDK version will not work with twitch.
+First we must get the proper version of AdoptOpenJDK. Visit the "AdoptOpenJDK website":https://adoptopenjdk.net/releases.html and ensure that 'OpenJDK 8 (LTS)' ^(1)^ and 'HotSpot' ^(1)^ are selected. Select your operating system ^(2)^ and the make sure the architecture is set to x64 ^(2)^. From here you will want the JRE, NOT the JDK ^(3)^. The JDK version will not work with twitch since the java argument that will be used will not detect the JDK version, only the JRE version. You do not need the JDK version if you are just a user; The JDK is for development.
 
 !https://github.com/04Slash/Updating-Java-AdoptOpenJDK/blob/main/Pictures/AOJDK2.png!
 
 ---
-After downloading the JRE version, run the .msi file and click Next, Accept the terms. Click the red X beside 'JavaSoft (Oracle) registry keys' and set it to 'Entire Feature will be installed on local hard drive'. From here go through the rest of the installation process.
+After downloading the JRE version, run the file and click Next, Accept the terms then Next. Click the red X beside 'JavaSoft (Oracle) registry keys' and set it to 'Entire Feature will be installed on local hard drive'. From here go through the rest of the installation process.
 
 !https://github.com/04Slash/Updating-Java-AdoptOpenJDK/blob/main/Pictures/AOJDK3.png!
 
@@ -16,7 +16,7 @@ Open the Twitch app and go into the settings. You can do so by clicking your pro
 !https://github.com/04Slash/Updating-Java-AdoptOpenJDK/blob/main/Pictures/AOJDK4.png!
 
 ---
-I recommend using more additional arguments to help tune the GC which may help reduce microstutters and long pauses after long periods of play. I stick with the ones that cpw has mentioned in [this post](https://www.reddit.com/r/feedthebeast/comments/5jhuk9/modded_mc_and_memory_usage_a_history_with_a/). He goes over what each one does if you're interested. I will paste them here for reference and to add the above version argument into it.
+I recommend using more additional arguments to help tune the GC which may help reduce microstutters and long pauses after long periods of play. I stick with the ones that cpw has mentioned in "this post":https://www.reddit.com/r/feedthebeast/comments/5jhuk9/modded_mc_and_memory_usage_a_history_with_a/. He goes over what each one does if you're interested. I will paste them here for reference and to add the above version argument into it.
 
 @-XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M -version:1.8+ -Xms8G@
 
