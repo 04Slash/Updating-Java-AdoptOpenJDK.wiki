@@ -1,1 +1,0 @@
-A guide to downloading and installing AdoptOpenJDK and getting Twitch to use that new version of java.
