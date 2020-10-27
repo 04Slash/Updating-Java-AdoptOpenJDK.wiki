@@ -1,7 +1,7 @@
 A guide to downloading and installing AdoptOpenJDK and getting Twitch to use that new version of java.
 
 ---
-First we must get the proper version of AdoptOpenJDK. Visit the "AdoptOpenJDK website":https://adoptopenjdk.net/releases.html and ensure that 'OpenJDK 8 (LTS)' ^(1)^ and 'HotSpot' ^(1)^ are selected. Select your operating system ^(2)^ and the make sure the architecture is set to x64 ^(2)^. From here you will want the JRE, NOT the JDK ^(3)^. The JDK version will not work with twitch since the java argument that will be used will not detect the JDK version, only the JRE version. You do not need the JDK version if you are just a user; The JDK is for development.
+First we must get the proper version of AdoptOpenJDK. Visit the "AdoptOpenJDK website":https://adoptopenjdk.net/releases.html?variant=openjdk8&jvmVariant=hotspot and ensure that 'OpenJDK 8 (LTS)' ^(1)^ and 'HotSpot' ^(1)^ are selected. Select your operating system ^(2)^ and the make sure the architecture is set to x64 ^(2)^. From here you will want the JRE, NOT the JDK ^(3)^. The JDK version will not work with twitch since the java argument that will be used will not detect the JDK version, only the JRE version. You do not need the JDK version if you are just a user; The JDK is for development.
 
 !https://github.com/04Slash/Updating-Java-AdoptOpenJDK/blob/main/Pictures/AOJDK2.png!
 
