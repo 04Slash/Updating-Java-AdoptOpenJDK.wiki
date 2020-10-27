@@ -6,7 +6,7 @@ First we must get the proper version of AdoptOpenJDK. Visit the "AdoptOpenJDK we
 !https://github.com/04Slash/Updating-Java-AdoptOpenJDK/blob/main/Pictures/AOJDK2.png!
 
 ---
-After downloading the JRE version, run the file and click Next, Accept the terms then Next. Click the red X beside 'JavaSoft (Oracle) registry keys' and set it to 'Entire Feature will be installed on local hard drive'. From here go through the rest of the installation process.
+After downloading the JRE version, run the file and click Next, Accept the terms then Next. Click the red X beside 'JavaSoft (Oracle) registry keys' and set it to 'Entire Feature will be installed on local hard drive'. From here go through the rest of the installation process. I also set the 'Set JAVA_HOME variable' to the same value. I don't think this is required but if you experience any issues then try setting this to 'Entire Feature' as well.
 
 !https://github.com/04Slash/Updating-Java-AdoptOpenJDK/blob/main/Pictures/AOJDK3.png!
 
