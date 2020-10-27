@@ -18,7 +18,7 @@ Open the Twitch app and go into the settings. You can do so by clicking your pro
 ---
 I recommend using more additional arguments to help tune the GC which may help reduce microstutters and long pauses after long periods of play. I stick with the ones that cpw has mentioned in "this post":https://www.reddit.com/r/feedthebeast/comments/5jhuk9/modded_mc_and_memory_usage_a_history_with_a/. He goes over what each one does if you're interested. I will paste them here for reference and to add the above version argument into it.
 
-@-XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M -version:1.8+ -Xms8G@
+@-XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M -version:1.8+@
 
 cpw also recommends setting -Xms to the same value as your allocated ram. If you've allocated 8GB of ram you would set this to -Xms8G, which should look like this:
 
