@@ -23,3 +23,5 @@ I recommend using more additional arguments to help tune the GC which may help r
 cpw also recommends setting -Xms to the same value as your allocated ram. If you've allocated 8GB of ram you would set this to -Xms8G, which should look like this:
 
 @-XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M -version:1.8+ -Xms8G@
+
+**If you do not allocate 8GB of ram do not use -Xms8G!** Change the 8 in 8G to the amount of ram you allocate.
